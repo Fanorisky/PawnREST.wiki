@@ -6,13 +6,13 @@ Official documentation for PawnREST: an open.mp/SA-MP component that provides in
 
 | Page | Scope |
 | --- | --- |
-| [Getting Started](./Getting-Started.md) | Install, bootstrap, and first working routes |
-| [API Reference](./API-Reference.md) | Complete native/constant reference from `PawnREST.inc` |
-| [JSON Node Guide](./JSON-Node-Guide.md) | JSON lifecycle, ownership, and composition patterns |
-| [Outbound HTTP Guide](./Outbound-HTTP-Guide.md) | Request client setup, callbacks, and failure handling |
-| [WebSocket Guide](./WebSocket-Guide.md) | Text/JSON websocket client usage and lifecycle |
-| [Callbacks](./Callbacks.md) | Callback signatures and runtime behavior |
-| [Use Cases](./Use-Cases.md) | Practical deployment patterns and integration ideas |
+| [Getting Started](Getting-Started) | Install, bootstrap, and first working routes |
+| [API Reference](API-Reference) | Complete native/constant reference from `PawnREST.inc` |
+| [JSON Node Guide](JSON-Node-Guide) | JSON lifecycle, ownership, and composition patterns |
+| [Outbound HTTP Guide](Outbound-HTTP-Guide) | Request client setup, callbacks, and failure handling |
+| [WebSocket Guide](WebSocket-Guide) | Text/JSON websocket client usage and lifecycle |
+| [Callbacks](Callbacks) | Callback signatures and runtime behavior |
+| [Use Cases](Use-Cases) | Practical deployment patterns and integration ideas |
 
 ## Capability Matrix
 
@@ -41,13 +41,3 @@ Official documentation for PawnREST: an open.mp/SA-MP component that provides in
 2. **Data layer**: request helpers (`REST_GetRequest*`) + node JSON API (`Json*`).
 3. **Outbound layer**: `REST_RequestsClient`, `REST_Request*`, `REST_WebSocket*`.
 4. **Integration layer**: callbacks for upload, request, and websocket events.
-
-## Recommended Reading Order
-
-1. [Getting Started](./Getting-Started.md)
-2. [API Reference](./API-Reference.md)
-3. [JSON Node Guide](./JSON-Node-Guide.md)
-4. [Outbound HTTP Guide](./Outbound-HTTP-Guide.md)
-5. [WebSocket Guide](./WebSocket-Guide.md)
-6. [Callbacks](./Callbacks.md)
-7. [Use Cases](./Use-Cases.md)

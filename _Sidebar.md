@@ -1,13 +1,13 @@
 ### Overview
-- [Home](./Home.md)
-- [Getting Started](./Getting-Started.md)
-- [API Reference](./API-Reference.md)
+- [Home](Home)
+- [Getting Started](Getting-Started)
+- [API Reference](API-Reference)
 
 ### Guides
-- [JSON Node Guide](./JSON-Node-Guide.md)
-- [Outbound HTTP Guide](./Outbound-HTTP-Guide.md)
-- [WebSocket Guide](./WebSocket-Guide.md)
+- [JSON Node Guide](JSON-Node-Guide)
+- [Outbound HTTP Guide](Outbound-HTTP-Guide)
+- [WebSocket Guide](WebSocket-Guide)
 
 ### Operations
-- [Callbacks](./Callbacks.md)
-- [Use Cases](./Use-Cases.md)
+- [Callbacks](Callbacks)
+- [Use Cases](Use-Cases)

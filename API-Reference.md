@@ -267,4 +267,4 @@ stock bool:REST_RequestHeadersAppend(headers[], outputSize, const key[], const v
 
 ## Callback Signatures
 
-See [Callbacks](./Callbacks.md) for full callback signatures and behavior.
+See [Callbacks](Callbacks) for full callback signatures and behavior.

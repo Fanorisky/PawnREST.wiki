@@ -139,6 +139,6 @@ curl -X POST http://127.0.0.1:8080/api/announce \
 
 ## 8. Next Steps
 
-1. Review all natives in [API Reference](./API-Reference.md).
-2. Follow [JSON Node Guide](./JSON-Node-Guide.md) for ownership/lifecycle rules.
-3. Add outbound integrations with [Outbound HTTP Guide](./Outbound-HTTP-Guide.md) and [WebSocket Guide](./WebSocket-Guide.md).
+1. Review all natives in [API Reference](API-Reference).
+2. Follow [JSON Node Guide](JSON-Node-Guide) for ownership/lifecycle rules.
+3. Add outbound integrations with [Outbound HTTP Guide](Outbound-HTTP-Guide) and [WebSocket Guide](WebSocket-Guide).
