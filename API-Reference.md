@@ -6,8 +6,7 @@ This reference mirrors the public API in `PawnREST.inc`.
 
 ### HTTP Methods
 
-`HTTP_GET`, `HTTP_POST`, `HTTP_PUT`, `HTTP_PATCH`, `HTTP_DELETE`, `HTTP_HEAD`, `HTTP_OPTIONS`  
-Aliases are also available as `HTTP_METHOD_*`.
+`HTTP_METHOD_GET`, `HTTP_METHOD_POST`, `HTTP_METHOD_PUT`, `HTTP_METHOD_PATCH`, `HTTP_METHOD_DELETE`, `HTTP_METHOD_HEAD`, `HTTP_METHOD_OPTIONS`
 
 ### Conflict Modes (Inbound Upload Route)
 

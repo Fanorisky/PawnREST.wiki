@@ -57,7 +57,7 @@ new g_HealthRoute = -1;
 public OnGameModeInit()
 {
     REST_Start(8080);
-    g_HealthRoute = REST_Route(HTTP_GET, "/api/healthz", "API_Healthz");
+    g_HealthRoute = REST_Route(HTTP_METHOD_GET, "/api/healthz", "API_Healthz");
     return 1;
 }
 
@@ -76,7 +76,7 @@ public API_Healthz(requestId)
 ## 5. Handle JSON Request Bodies
 
 ```pawn
-REST_Route(HTTP_POST, "/api/announce", "API_Announce");
+REST_Route(HTTP_METHOD_POST, "/api/announce", "API_Announce");
 
 public API_Announce(requestId)
 {
