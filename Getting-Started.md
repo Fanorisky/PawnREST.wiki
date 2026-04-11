@@ -4,7 +4,7 @@ This page walks through a minimal, production-shaped setup: server bootstrap, fi
 
 ## 1. Install
 
-1. Copy `pawnrest.so` (Linux) or `pawnrest.dll` (Windows) to your server `components/` directory.
+1. Copy `PawnREST.so` (Linux) or `PawnREST.dll` (Windows) to your server `components/` directory.
 2. Copy `PawnREST.inc` to your Pawn include directory.
 3. Add the include in your gamemode:
 
@@ -35,11 +35,11 @@ public OnGameModeInit()
 {
     REST_Start(8080);
 
-    g_MapRoute = REST_RegisterRoute("/maps", "scriptfiles/maps/", ".map,.json", 50);
-    REST_AddKey(g_MapRoute, "upload-secret");
-    REST_SetRequireCRC32(g_MapRoute, true);
-    REST_AllowList(g_MapRoute, true);
-    REST_AllowDownload(g_MapRoute, true);
+    g_MapRoute = FILE_RegisterRoute("/maps", "scriptfiles/maps/", ".map,.json", 50);
+    FILE_AddAuthKey(g_MapRoute, "upload-secret");
+    FILE_SetRequireCRC32(g_MapRoute, true);
+    FILE_AllowList(g_MapRoute, true);
+    FILE_AllowDownload(g_MapRoute, true);
     return 1;
 }
 ```
@@ -57,7 +57,7 @@ new g_HealthRoute = -1;
 public OnGameModeInit()
 {
     REST_Start(8080);
-    g_HealthRoute = REST_Route(HTTP_METHOD_GET, "/api/healthz", "API_Healthz");
+    g_HealthRoute = REST_RegisterAPIRoute(HTTP_METHOD_GET, "/api/healthz", "API_Healthz");
     return 1;
 }
 
@@ -76,11 +76,11 @@ public API_Healthz(requestId)
 ## 5. Handle JSON Request Bodies
 
 ```pawn
-REST_Route(HTTP_METHOD_POST, "/api/announce", "API_Announce");
+REST_RegisterAPIRoute(HTTP_METHOD_POST, "/api/announce", "API_Announce");
 
 public API_Announce(requestId)
 {
-    new body = RequestJson(requestId);
+    new body = GetRequestJsonNode(requestId);
     if (body == -1)
     {
         RespondError(requestId, 400, "Invalid JSON");
@@ -113,7 +113,7 @@ new g_API = -1;
 
 public OnGameModeInit()
 {
-    g_API = REST_RequestsClient("https://api.example.com");
+    g_API = REST_CreateRequestClient("https://api.example.com");
     REST_Request(g_API, "/ping", HTTP_METHOD_GET, "OnPing");
     return 1;
 }
@@ -142,3 +142,4 @@ curl -X POST http://127.0.0.1:8080/api/announce \
 1. Review all natives in [API Reference](API-Reference).
 2. Follow [JSON Node Guide](JSON-Node-Guide) for ownership/lifecycle rules.
 3. Add outbound integrations with [Outbound HTTP Guide](Outbound-HTTP-Guide) and [WebSocket Guide](WebSocket-Guide).
+4. Use [Troubleshooting](Troubleshooting) for architecture mismatch, route 404, and missing-input diagnostics.
